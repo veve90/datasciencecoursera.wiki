@@ -1,3 +1,5 @@
+https://www.coursera.org/learn/r-programming
+
 # History
 * R is an implementation of the S language
 * S was created at the Bell Labs
