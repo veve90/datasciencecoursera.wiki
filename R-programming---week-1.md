@@ -19,4 +19,9 @@ https://www.coursera.org/learn/r-programming
 * there are about 4000 packages (not controlled, uploaded by users)
 
 
-## 
+## R notes
+* comment #
+* assignements ->
+* print print(x) or x
+* sequence from 1 to 20 1:20
+* 
