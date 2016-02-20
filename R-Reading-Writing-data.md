@@ -25,8 +25,7 @@
       * classes <- sapply(initial, class)
       * allData <- read.table("fileName.csv",colClasses = classes)
 
-# Connections to the outside world
+# Connections ==> like connections to database / create, close
 * files
 * gzfile
 * url
-* 
