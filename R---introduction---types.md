@@ -19,20 +19,20 @@
 * there are about 4000 packages (not controlled, uploaded by users)
 
 
-## R notes
+# R notes
 * comment #
 * assignements ->
 * print print(x) or x
 * sequence from 1 to 20 1:20
 
-### R Atomic Classes
+## R Atomic Classes
 * character
 * numeric (double precision real numbers)
 * integer ==> 1L
 * complex
 * logical (true/false)
 
-### R Objects
+##R Objects
 * All objects can have attributes ==> function attributes()
    * name
          * x <-1:3
