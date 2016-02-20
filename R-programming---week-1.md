@@ -35,6 +35,11 @@
 ### R Objects
 * All objects can have attributes ==> function attributes()
    * name
+         * x <-1:3
+         * names(x) <- c("1 name","2 name","3 name")
+         * names(x)
+         * y <- matrix(1:4,nrow=2,ncol=2)
+         * dimnames(y) <- list (c("a","b"),c("c","d"))
    * dimension (matrice, array)
    * length
    * other attributes
@@ -46,6 +51,7 @@
     * convert vector:  as.numeric(x), as.chacter(x), as.logical(x), as.complex(x)
     * single braquets when displayed
 * Lists ==> as vectors just that we can have different kind of objects, double braquets
+   * x <- list(1,2,3)
 * Matrices ==> Vectors with a dimension attribute
    * x <- matrix(nrow=2,ncol=3)
    * dim(x)
@@ -59,10 +65,20 @@
    * glm()
    * x <- factors(c("yes","no","yes","yes","yes")) ==> we will have the levels attribute
    * x <- factors(c("yes","no","yes","yes","yes"), levels("yes","no")) ==> important to explicity tell R when yes will be the explicit baseline level
-
+* Data Frames
+   * usually store tabular data
+   * save lists
+   * each line has the same length but each column can have different types
+   * attributes: row.names
+   * usually created by read.csv(), read.table()
+   * x <- data.frame(first_column=1:4,second_column=(T,F,T,T))
+   * nrow(x)
+   * ncol(x)
 
    
 
 ## R special characters
 * Inf ==> infinity
-* NaN ==> not a number/ missing value
+* NaN ==> Not a number ==> is.nana()
+* Na ==>  missing value ==> is.na()
+
