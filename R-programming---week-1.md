@@ -24,4 +24,28 @@ https://www.coursera.org/learn/r-programming
 * assignements ->
 * print print(x) or x
 * sequence from 1 to 20 1:20
+
+### R Atomic Classes
+* character
+* numeric (double precision real numbers)
+* integer ==> 1L
+* complex
+* logical (true/false)
+
+### R Objects
+* Vector ==> use the vector(type of object, length of vector) function
+    * x <- c(0.1,0.3)
+    * x <- 2:35
+    * x <- vector("numeric",10)
+    * if we do something like x <- c(1.7,"a") everything will be converted into strings because vectors can have only one type of objects
+* can have attributes ==> function attributes()
+   * name
+   * dimension (matrice, array)
+   * length
+   * other attributes
+   
+
+## R special characters
+* Inf ==> infinity
+* NaN ==> not a number/ missing value
 * 
