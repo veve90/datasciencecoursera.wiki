@@ -45,6 +45,10 @@
    * x <- matrix(nrow=2,ncol=3)
    * dim(x)
    * attributes(x)
+   * y <-1:4
+   * z <-10:13
+   * cbind(y,z)
+   * rbind(y,y)
 * can have attributes ==> function attributes()
    * name
    * dimension (matrice, array)
