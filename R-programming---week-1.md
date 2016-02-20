@@ -33,6 +33,11 @@
 * logical (true/false)
 
 ### R Objects
+* All objects can have attributes ==> function attributes()
+   * name
+   * dimension (matrice, array)
+   * length
+   * other attributes
 * Vector ==> use the vector(type of object, length of vector) function
     * x <- c(0.1,0.3)
     * x <- 2:35
@@ -49,15 +54,15 @@
    * z <-10:13
    * cbind(y,z)
    * rbind(y,y)
-* can have attributes ==> function attributes()
-   * name
-   * dimension (matrice, array)
-   * length
-   * other attributes
+* Factors ==> used for categorical data without or with order example (female, male)
+   * lm()
+   * glm()
+   * x <- factors(c("yes","no","yes","yes","yes")) ==> we will have the levels attribute
+   * x <- factors(c("yes","no","yes","yes","yes"), levels("yes","no")) ==> important to explicity tell R when yes will be the explicit baseline level
+
 
    
 
 ## R special characters
 * Inf ==> infinity
 * NaN ==> not a number/ missing value
-* 
