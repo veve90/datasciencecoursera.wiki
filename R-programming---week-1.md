@@ -1,4 +1,4 @@
-https://www.coursera.org/learn/r-programming
+**Source of notes:** https://www.coursera.org/learn/r-programming
 
 # History
 * R is an implementation of the S language
@@ -38,11 +38,19 @@ https://www.coursera.org/learn/r-programming
     * x <- 2:35
     * x <- vector("numeric",10)
     * if we do something like x <- c(1.7,"a") everything will be converted into strings because vectors can have only one type of objects
+    * convert vector:  as.numeric(x), as.chacter(x), as.logical(x), as.complex(x)
+    * single braquets when displayed
+* Lists ==> as vectors just that we can have different kind of objects, double braquets
+* Matrices ==> Vectors with a dimension attribute
+   * x <- matrix(nrow=2,ncol=3)
+   * dim(x)
+   * attributes(x)
 * can have attributes ==> function attributes()
    * name
    * dimension (matrice, array)
    * length
    * other attributes
+
    
 
 ## R special characters
