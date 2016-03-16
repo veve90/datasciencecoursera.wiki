@@ -1,3 +1,6 @@
+Can be used to optimize read and write from/to file.
+
+
 ```
 df <- data.frame(1L:5L,seq(0,1,length.out=5),c("&","a","vc","dsq","dsq",stringsAsFactors=FALSE))
 h5write(df,"exqample.h5","df")
